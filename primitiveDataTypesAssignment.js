@@ -1,3 +1,4 @@
+//Primitive data Types
 let userName = 'Student';
 let organization = 'HPE';
 let contactNumber = 9999999999;
