@@ -1,4 +1,4 @@
-let userName = 'Nagamalleswari';
+let userName = 'Student';
 let organization = 'HPE';
 let contactNumber = 9999999999;
 let knownAutomation = true;
